@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calculadora - Todo en 1</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <h1>Calculadora (archivo separado - versión robusta)</h1>
+
+  <div class="container">
+    <label for="num1">Número 1</label>
+    <input id="num1" type="number" placeholder="Ej: 10">
+
+    <label for="num2">Número 2</label>
+    <input id="num2" type="number" placeholder="Ej: 5">
+
+    <label for="operacion" style="margin-top:14px">Selecciona la operación:</label>
+    <select id="operacion" style="width:100%;padding:8px;border-radius:6px;border:1px solid #ddd;margin-top:6px">
+      <option value="suma">Suma</option>
+      <option value="resta">Resta</option>
+      <option value="multiplicacion">Multiplicación</option>
+      <option value="division">División</option>
+    </select>
+
+    <button id="btnCalcular" type="button">CALCULAR</button>
+
+    <div id="resultado">Resultado: —</div>
+    <div id="debug"></div>
+    <div class="nota">Abre la consola (F12 → Console) para ver logs de depuración.</div>
+  </div>
+
+  <!-- Script al final (está bien) -->
+ <script src="js/scripts.js"></script>
+
+</body>
+</html>
